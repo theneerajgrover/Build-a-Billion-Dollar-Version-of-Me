@@ -1,0 +1,8 @@
+{
+  "name": "Build a Billion-Dollar Version of Me",
+  "description": "An AI-powered life simulator, RPG progression engine, personality analysis dashboard, and custom growth roadmap simulator to unlock your billionaire version.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
